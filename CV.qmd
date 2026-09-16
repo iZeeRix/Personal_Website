@@ -4,4 +4,66 @@ published-title: "Last modified:"
 date: last-modified
 ---
 
+<!-- ```{=html} -->
+
+<!-- <style> -->
+
+<!-- td, th { -->
+
+<!--    border: none!important; -->
+
+<!-- } -->
+
+<!-- </style> -->
+
+<!-- ``` -->
+
 ![](Attachments/Pictures/2026-04-07_CV_Seite_1.png){fig-align="center" width="100%"} ![](Attachments/Pictures/2026-04-07_CV_Seite_2.png){fig-align="center" width="100%"} ![](Attachments/Pictures/2026-05-06_CV_Seite_3.png){fig-align="center" width="100%"} ![](Attachments/Pictures/2026-04-07_CV_Seite_4.png){fig-align="center" width="100%"}
+
+<!-- # Cornelius Holler -->
+
+<!-- ::::: grid -->
+
+<!-- ::: g-col-3 -->
+
+<!-- ![](Attachments/Pictures/2025-10_Coni.jpg){width="100%"} -->
+
+<!-- ::: -->
+
+<!-- ::: g-col-9 -->
+
+<!-- **\***13.08.1997\ -->
+
+<!-- [cornelius.holler\@uni-saarland.de](mailto:cornelius.holler@uni-saarland.de)\ -->
+
+<!-- [corneliusholler.de](corneliusholler.de){target="_blank"} -->
+
+<!-- ::: -->
+
+<!-- ::::: -->
+
+<!-- ## Education -->
+
+<!-- |  |  | -->
+
+<!-- |------------------------------------------------|-----------------------| -->
+
+<!-- | **Doctor of Philosophy (Dr. phil.)** \| *Sports Pedagogy* <br> Heidelberg University (Final Grade: *summa cum laude*) | Nov. 2021 -- Jan. 2026 | -->
+
+<!-- | **Master of Education (M. Ed.)** \| *Mathematics & Sports* <br> Heidelberg University (Final Grade: *1.3*) | Oct. 2019 -- Nov. 2021 | -->
+
+<!-- | **Bachelor of Science (B. Sc.)** \| *Mathematics & Sports / Sports Science* <br> Heidelberg University (Final Grade: *1.8*) | Oct. 2015 -- Apr. 2019 | -->
+
+<!-- ## Relevant Work Experience -->
+
+<!-- |  |  | -->
+
+<!-- |---------------------------------------------------|---------------------| -->
+
+<!-- | **Postdoctoral Researcher** \| *Prof. Dr. Aiko Möhwald* <br> Institute of Sport Sciences, Saarland University | since Oct. 2025 | -->
+
+<!-- | **Research Stay** \| *Prof. Dr. René Veenstra* <br> Department of Sociology, University of Groningen | Feb. -- May 2025 | -->
+
+<!-- | **Research Assistant** \| *Prof. Dr. Rüdiger Heim* <br> Institute of Sports and Sports Sciences, Heidelberg University | Dec. 2021 -- Jul. 2022 | -->
+
+<!-- | **Student Assistant** \| *Prof. Dr. Rüdiger Heim* <br> Institute of Sports and Sports Sciences, Heidelberg University | Aug. 2017 -- Mar. 2019 & <br> Oct. 2019 -- Nov. 2021 | -->

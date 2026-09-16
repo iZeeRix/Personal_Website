@@ -60,7 +60,7 @@
     "href": "qualitepe-interaktiv.html",
     "title": "Web-App zur interaktiven Nutzung des QualiTePE Fragebogens für die Analyse von Sporteinheiten",
     "section": "",
-    "text": "Hier geht es zurück zur Übersicht über die Projekte für die Lehre\nIch benutze das theoretische Framework und den Fragebogen des QualiTePE Projektes in meinem Seminar “Microteaching” im Sommersemester 2026 an der Universität des Saarlandes. Die Studierenden nehmen ein Video von sich auf, in dem sie eine sportliche Einheit anleiten. Dieses Video wird dann anhand der QualiTePE Skalen von den Studierenden und mir beobachtet und analysiert. Hierfür habe ich eine Shiny-App programmiert, um den Studierenden die Möglichkeit zu geben, einen invididuellen Fragebogen aufzusetzen, ihr Video von ihren Kommiliton:innen beobachten zu lassen und direktes und übersichtliches Feedback zu bekommen. Die App hat drei Funktionen:"
+    "text": "Hier geht es zurück zur Übersicht über die Projekte für die Lehre\nIch benutze das theoretische Framework und den Fragebogen des QualiTePE Projektes in meinem Seminar “Microteaching” im Sommersemester 2026 an der Universität des Saarlandes. Die Studierenden nehmen ein Video von sich auf, in dem sie eine sportliche Einheit anleiten. Dieses Video wird dann anhand der QualiTePE Skalen von den Studierenden und mir beobachtet und analysiert. Hierfür habe ich eine Shiny-App programmiert, um den Studierenden die Möglichkeit zu geben, online einen invididuellen Fragebogen aufzusetzen, ihr Video von ihren Kommiliton:innen beobachten zu lassen und direktes und übersichtliches Feedback zu bekommen. Die App hat drei Funktionen:"
   },
   {
     "objectID": "qualitepe-interaktiv.html#fragebogen-erstellen",
@@ -88,7 +88,7 @@
     "href": "qualitepe-interaktiv.html#hier-gehts-zur-app",
     "title": "Web-App zur interaktiven Nutzung des QualiTePE Fragebogens für die Analyse von Sporteinheiten",
     "section": "Hier gehts zur App",
-    "text": "Hier gehts zur App\nSie können die App hier finden: https://corneliusholler.shinyapps.io/QualiTePE-Interaktiv/\nFür ein Beispiel einer Sitzung können Sie den Code “IFTKAA” in 3. eingeben und die Ergebnisse anschauen."
+    "text": "Hier gehts zur App\nSie können die Web-App hier finden: https://corneliusholler.shinyapps.io/QualiTePE-Interaktiv/\nFür ein Beispiel einer Sitzung können Sie den Code “IFTKAA” in 3. eingeben und die Ergebnisse anschauen."
   },
   {
     "objectID": "private/ultimate_frisbee/heidees_mixed_streams.html",
